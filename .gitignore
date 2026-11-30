@@ -1,0 +1,74 @@
+
+# ==========================================
+# Dependencies
+# ==========================================
+node_modules/
+
+# ==========================================
+# Next.js build output
+# ==========================================
+.next/
+out/
+build/
+coverage/
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Browser automation and temporary profiles
+# ==========================================
+.cdp_next/
+.cdp_tmp*/
+visual_redirection/.cdp_tmp*/
+
+# ==========================================
+# Development phases and internal reports
+# ==========================================
+codebase_comparison/
+phase0/
+phase0_github_only/
+phase1_1_refinement/
+phase1_2_interactive_preview/
+phase1_3_quality_gate/
+phase1_4_validation/
+phase1_foundation/
+redesign/
+
+# ==========================================
+# Archives
+# ==========================================
+*.zip
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+*.tmp
+*.temp
+.cache/
+
+# ==========================================
+# Deployment and editor-generated files
+# ==========================================
+.vercel/
+.vscode/
+.idea/
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+# Internal design exploration and visual prototypes
+visual_redirection/
+# Unused duplicate asset collection
+assets/
+
+# Internal design exploration
+visual_redirection/
